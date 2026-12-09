@@ -358,4 +358,35 @@ There is no new unit, it's just $\frac{kg \cdot m}{s}$ or $N \cdot s$.
 
 Interestingly, the real formula for $F_{net}$ is
 $$ \frac{d}{dt}(m\xvec{v}) = F_{net} $$
+
+\subsection{Collisions}
+In a collision between two objects, we're often safe to assume that momentum is conserved because the collision is quick enough that outside forces, like gravity, don't have a significant impact on
+momentum. There are two extremes when it comes to collisions, but most of them are somewhere in between.
+
+The first of the extremes is perfectly elastic collisions, for which kinetic energy is conserved as well as momentum. These collisions are literally impossible in real life, but they come up a lot in problems.
+For elastic collisions, you can solve for initial and final velocities using a system of equations given the conservation of both momentum and kinetic energy:
+$$ m_av_{ai}+m_bv_{bi} = m_av_{af}+m_bv_{bf} \to m_a(v_{ai}-v_{af}) = m_b(v_{bf}-v_{ai})$$
+$$ \frac{1}{2}m_av_{ai}^2 + \frac{1}{2}m_bv_{bi}^2 = \frac{1}{2}m_av_{af}^2 + \frac{1}{2}m_bv_{bf}^2 \to m_a(v_{ai}-v_{af})(v_{ai}+v_{af}) = m_b(v_{bi}-v_{bf})(v_{bi}+v_{bf})$$
+As such,
+$$ v_{ai} + v_{af} = v_{bi} + v_{bf} $$
+
+The other of the extremes is perfectly inelastic collisions, for which kinetic energy is not conserved. The two objects stick together, and some energy is dissipated as heat, sound, etc.
+
+Most collisions are in between the two, just called inelastic collisions. Objects bounce off each other, but some kinetic energy is lost.
+
+\subsection{COM and Momentum}
+Recall that the formula for center of mass is:
+$$ \xvec{r_{com}} = \frac{\sum m_i \xvec{r_i}}{\sum m_i} $$
+
+With some calculus:
+$$ v_{com}M_{total} = \xvec{p_{total}} $$
+
+There are a few useful implications of this:
+
+\begin{enumerate}
+    \item
+        For any system, internal forces don't affect $v_{com}$ since they don't affect $\xvec{p_{total}}$
+    \item
+        $\sum \xvec{F_{ext}}=\dot{\xvec{p_{system}(t)}}=M\dot{\xvec{v_{com}(t)}}=M\xvec{a_{com}}$
+\end{enumerate}
 \end{document}
