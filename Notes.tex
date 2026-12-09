@@ -392,4 +392,39 @@ There are a few useful implications of this:
 
 \section{Rotational Mechanics}
 For now, we only care about "plane rotation," for which an object is rotated around a fixed axis of rotation, so points in that object move in a plane perpendicular to that axis.
+
+\subsection{Rotational Kinematics}
+It's best to learn rotational kinematics through analogy to translational kinematics:
+
+\begin{tabular}{|l|l|l|}
+    \hline
+                 & Translational                    & Rotational \\
+    \hline
+    Position     & $x$ (m, cm, in, etc.)            & $\theta$ \\
+    \hline
+    Velocity     & $v=\frac{dx}{dt}$                & $\omega = \frac{d\theta}{dt}$ \\
+                 & $\Delta x = \int_{t_1}^{t_2}vdt$ & $\Delta \theta = \int_{t_1}^{t_2}\omega dt$ \\
+    \hline
+    Acceleration & $a = \frac{dv}{dt}$              & $\alpha = \frac{d\omega}{dt}$ \\ 
+                 & $\Delta v = \int_{t_1}^{t_2}adt$ & $\Delta \omega = \int_{t_1}^{t_2}\alpha dt$ \\
+    \hline
+\end{tabular}
+\newpage
+For constant $\alpha$:
+\begin{itemize}
+    \item $\omega = \omega_0 + \alpha t$
+    \item $\omega_{avg} = \frac{\omega_0 + \omega}{2}$
+    \item $\Delta \theta = \omega_0t + \frac{1}{2}\alpha t^2$
+    \item $\omega^2 = \omega_0^2 + 2\alpha \Delta \theta$
+\end{itemize}
+
+To relate linear and angular quantities:
+For an object traveling in a circle, or an arc of a circle, the distance they travel ($\Delta s$) is
+$$ \Delta s = R \Delta \theta $$
+As such,
+$$ \frac{d}{dt}(\Delta s) = \frac{d}{dt}(R\Delta \theta)$$
+$$v = R\omega $$
+Note that this is $v$ (speed), not $\xvec{v}$ (velocity). It doesn't concern the direction of travel, so we can only determine the parallel component of acceleration from it:
+$$a_{\parallel} = R\alpha$$
+In order to find the perpendicular component of acceleration, you can use the centripetal acceleration formula $\frac{v^2}{R}$ we found earlier.
 \end{document}
