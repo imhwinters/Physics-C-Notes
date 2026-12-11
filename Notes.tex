@@ -431,8 +431,16 @@ In order to find the perpendicular component of acceleration, you can use the ce
 \subsection{Torque}
 Torque is the rotational analog to force. It's represented by the variable $\tau$.
 The actual definition is
-$$ \tau = \xvec{r} \times \xvec{F} $$
+$$ \xvec{\tau} = \xvec{r} \times \xvec{F} $$
 where $\xvec{r}$ is the position vector of the point where the force is applied.
-
 Note that it has the same unit of energy ($N*m$).
+
+This definition is too complex for our purposes. In this class, $\xvec{r}$ and $\xvec{F}$ will always be in the plane of the page, so there are only two possible directions for ${\xvec{\tau}}$:
+going into the page(clockwise) or going out of the page(counter-clockwise).
+
+In general,
+$$ ||\xvec{\tau}|| = rF\sin\theta $$
+
+But it's much easier to use the lever arm, represented by $l$, the perpendicular (shortest) distance between the point of origin and the line of action (the line that $\xvec{F}$ is pointing down):
+$$ ||\xvec{\tau}|| = Fl $$
 \end{document}
